@@ -1,0 +1,5 @@
+com\cognizant\pages\LoginPage.class
+com\cognizant\pages\RegistrationPage.class
+com\cognizant\pages\SearchPage.class
+com\cognizant\utils\DriverUtils.class
+com\cognizant\tests\DemoWebShopTests.class
