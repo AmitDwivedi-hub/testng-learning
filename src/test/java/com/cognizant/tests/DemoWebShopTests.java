@@ -41,7 +41,7 @@ public class DemoWebShopTests {
         registrationPage = new RegistrationPage(driver);
         registrationPage.navigateToRegistration();
         registrationPage.validateRegistrationFields();
-        registrationPage.fillRegistrationForm("TestUser7fn", "TestUser7ln", "TestUser8fn@example.com", "password7", "password7");
+        registrationPage.fillRegistrationForm("TestUser7fn", "TestUser7ln", "TestUser10fn@example.com", "password7", "password7");
         registrationPage.validateRegistrationSuccess();
     }
 
